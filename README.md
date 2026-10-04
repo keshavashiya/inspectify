@@ -37,7 +37,7 @@ Mode 1: Uvicorn (Local)          Mode 2: Docker Compose          Mode 3: Kuberne
 
 ## Key Features
 
-- � **6 Damaege Types**: Detects dents, scratches, cracks, broken lamps, shattered glass, and flat tires
+- 🚗 **6 Damage Types**: Detects dents, scratches, cracks, broken lamps, shattered glass, and flat tires
 - 🤖 **YOLO11m Model**: State-of-the-art object detection with configurable confidence thresholds
 - 📸 **Smart Enhancement**: Automatic low-light image enhancement using CLAHE (Contrast Limited Adaptive Histogram Equalization)
 - 💾 **Dual Storage**: In-memory caching for fast retrieval + disk storage for annotated images
